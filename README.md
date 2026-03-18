@@ -101,4 +101,4 @@ This project is licensed under the **ISC License**.
 
 ---
 
-*Handcrafted with ❤️ by AG6589 and Antigravity.*
+*Handcrafted with ❤️ by AG6589 .*
