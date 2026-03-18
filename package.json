@@ -1,0 +1,16 @@
+{
+  "name": "danzflo-merch-root",
+  "version": "1.0.0",
+  "description": "Danzflo Merch E-Commerce",
+  "main": "index.js",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
